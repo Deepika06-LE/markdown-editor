@@ -1,0 +1,60 @@
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #0d1b2a, #1b263b);
+  color: #fff;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.editor-container {
+  width: 90%;
+  height: 90%;
+  display: flex;
+  gap: 15px;
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(10px);
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5);
+}
+
+#markdown-input {
+  width: 50%;
+  padding: 18px;
+  border: none;
+  outline: none;
+  font-size: 16px;
+  color: #e0e0e0;
+  background: rgba(0,0,0,0.4);
+  border-radius: 0 12px 12px 0;
+  resize: none;
+}
+
+#markdown-preview {
+  width: 50%;
+  padding: 18px;
+  overflow-y: auto;
+  background: rgba(255,255,255,0.08);
+  border-radius: 12px 0 0 12px;
+}
+
+#markdown-preview h1,
+#markdown-preview h2,
+#markdown-preview h3 {
+  color: #ffdd57;
+  margin-top: 1em;
+}
+
+#markdown-preview p {
+  margin: 0.5em 0;
+  line-height: 1.6;
+}
+
+#markdown-preview code {
+  background: #1b263b;
+  padding: 4px 6px;
+  border-radius: 4px;
+  color: #f1f1f1;
+}
